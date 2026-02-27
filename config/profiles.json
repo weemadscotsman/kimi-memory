@@ -1,0 +1,23 @@
+{
+  "active_profile": "default",
+  "profiles": {
+    "default": {
+      "name": "default",
+      "description": "Default memory profile",
+      "created": "2026-02-24T15:54:20",
+      "settings": {
+        "chunk_size": 1000,
+        "chunk_overlap": 200,
+        "auto_save_sessions": true,
+        "context_window_size": 5,
+        "embedding_model": "default"
+      }
+    }
+  },
+  "system": {
+    "version": "1.0.0",
+    "db_backend": "chromadb",
+    "max_file_size_mb": 500,
+    "batch_size": 100
+  }
+}
